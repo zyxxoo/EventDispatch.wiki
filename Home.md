@@ -6,11 +6,11 @@
 
 ***
 
-# 下拉放大
+# 下拉放大组件
 
 下拉放大组件是使用 LinkageBaseFrameLayout 来封装的组件，是一个学习 Android 事件分发的好例子，同时如果想要类似的效果，自己在布局里面用
 com.totora.view.PullZoomListView 或者 com.totora.view.PullZoomScrollView
 
-# 效果示意图如下
+## 下拉放大组件效果示意图如下
 
 
