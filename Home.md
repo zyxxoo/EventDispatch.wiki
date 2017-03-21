@@ -1,0 +1,16 @@
+# 事件分发处理
+
+详细的说明请移步 [博客园]{http://www.cnblogs.com/zhangyan-2015/p/6592914.html}
+
+简单的说通过继承 com.totoro.base.LinkageBaseFrameLayout 来自定义 view， 这个类很好的封装了事件分发的逻辑，具体请看上面的博客介绍
+
+***
+
+# 下拉放大
+
+下拉放大组件是使用 LinkageBaseFrameLayout 来封装的组件，是一个学习 Android 事件分发的好例子，同时如果想要类似的效果，自己在布局里面用
+com.totora.view.PullZoomListView 或者 com.totora.view.PullZoomScrollView
+
+# 效果示意图如下
+
+
