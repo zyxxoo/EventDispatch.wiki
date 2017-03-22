@@ -13,4 +13,6 @@ com.totora.view.PullZoomListView 或者 com.totora.view.PullZoomScrollView
 
 ## 下拉放大组件效果示意图如下
 
+![](http://images2015.cnblogs.com/blog/501719/201703/501719-20170322130004205-1182661696.gif)
 
+![](http://images2015.cnblogs.com/blog/501719/201703/501719-20170322130017549-1395401610.gif)
